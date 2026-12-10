@@ -14,6 +14,7 @@ public class JavaApplication7 {
      */
     public static void main(String[] args) {
         System.out.println("Initial version");
+        System.out.println("Updated version");
     }
     
 }
